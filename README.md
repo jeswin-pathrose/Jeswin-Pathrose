@@ -1,16 +1,32 @@
-## Hi there 👋
+# Jeswin
 
-<!--
-**jeswin-pathrose/Jeswin-Pathrose** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer working with .NET, APIs, databases, and cloud systems.
 
-Here are some ideas to get you started:
+I build server-side applications using ASP.NET Core, SQL Server, and AWS.  
+My work focuses on practical backend development, system design, and cloud deployments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Tech Stack
+- .NET / ASP.NET Core
+- Web API, MVC, Microservices
+- SQL Server, Stored Procedures
+- AWS (ECS, Lambda, S3, Textract, Comprehend)
+- Docker
+- IIS (Windows Server)
+
+---
+
+## What I Work On
+- Backend APIs and services
+- Database-driven applications
+- Cloud-deployed .NET systems
+- AI-integrated backend workflows
+
+---
+
+## Current Focus
+- System design
+- Cloud-native .NET applications
+- DevOps and CI/CD
+- AI integration in backend systems
